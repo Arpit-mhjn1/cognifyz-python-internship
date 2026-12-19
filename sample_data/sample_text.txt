@@ -1,0 +1,5 @@
+Python is a versatile language for automation, data analysis, and software development.
+Clean Python code emphasizes readability, clear naming, and thoughtful error handling!
+During this Cognifyz internship, developers practice core Python skills: strings, files, and algorithms.
+Don't overlook edge cases—test your functions thoroughly, read the output, and refine your work.
+Clear tests make software reliable, maintainable, and fun to build.
